@@ -14,18 +14,21 @@
   <a href="mailto:md.mehedihasan3012@gmail.com">📧 Email</a> ·
   <a href="https://www.linkedin.com/">💼 LinkedIn</a> ·
   <a href="https://github.com/tuhenmd28">🐙 GitHub</a> ·
-  📍 Dhaka, Bangladesh
+  📍 Chattogram, Bangladesh · Available remotely · Open to relocation to UAE/Gulf with company-sponsored visa
 </p>
 
 </div>
 
 👨‍💻 About Me
 
-I’m a full-stack web developer with professional experience since 2021. I build scalable, secure, and user-focused web applications from database design and backend architecture to responsive interfaces, API integration, deployment, and optimization.
+I'm a Full Stack Developer based in Chattogram with over 5 years of experience at R-Creation, building complete web applications end to end — from MySQL/PostgreSQL schema design to the React screen. My core stack is Laravel/PHP (including CodeIgniter and Core PHP), React/JavaScript, Node/Express, Tailwind/Bootstrap and REST API development and integration, including payment gateway and LLM API integration.
 
-I specialize in PHP, Laravel, MySQL, MongoDB, Node.js, React, HTML, Bootstrap, and Tailwind CSS. I also work as a PHP Coordinator, supporting technical planning, code quality, team collaboration, and reliable project delivery.
+The systems I have built include ERP and business management software, CRM with lead/client management, hospital and school management systems, e-commerce platforms and booking systems — with role-based access control, dashboards and accounting/reporting modules.
 
-Today, I use AI-assisted development and vibe-coding workflows to accelerate research, reduce repetitive work, solve problems faster, and deliver maintainable production-ready applications.
+I use Claude, Cursor, GitHub Copilot and Antigravity daily for AI-assisted development, and I review, test and validate AI-generated code before it goes into production. Currently learning RAG.
+
+🌐 Portfolio: https://mehedihasantuhen.com/
+💼 LinkedIn: https://www.linkedin.com/in/mdmehedihasan11
 
 🚀 Current Focus
 
@@ -86,7 +89,7 @@ Tools & Practices
 
 I’m open to collaborating on meaningful web applications, developer tools, SaaS products, and opportunities where technology can create measurable value.
 
-📧 Email: md.mehedihasan3012@gmail.com📍 Location: Dhaka, Bangladesh
+📧 Email: md.mehedihasan3012@gmail.com · 📍 Location: Chattogram, Bangladesh
 
 <div align="center">
 
